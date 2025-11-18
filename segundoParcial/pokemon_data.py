@@ -1,0 +1,43 @@
+pokemons_data = [
+    {"nombre": "Bulbasaur", "numero": 1, "tipos": ["planta", "veneno"], "debilidades": ["fuego", "psiquico", "volador", "hielo"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Ivysaur", "numero": 2, "tipos": ["planta", "veneno"], "debilidades": ["fuego", "psiquico", "volador", "hielo"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Venusaur", "numero": 3, "tipos": ["planta", "veneno"], "debilidades": ["fuego", "psiquico", "volador", "hielo"], "megaevolucion": True, "gigamax": True},
+    {"nombre": "Charmander", "numero": 4, "tipos": ["fuego"], "debilidades": ["agua", "tierra", "roca"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Charmeleon", "numero": 5, "tipos": ["fuego"], "debilidades": ["agua", "tierra", "roca"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Charizard", "numero": 6, "tipos": ["fuego", "volador"], "debilidades": ["agua", "electrico", "roca"], "megaevolucion": True, "gigamax": True},
+    {"nombre": "Squirtle", "numero": 7, "tipos": ["agua"], "debilidades": ["electrico", "planta"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Wartortle", "numero": 8, "tipos": ["agua"], "debilidades": ["electrico", "planta"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Blastoise", "numero": 9, "tipos": ["agua"], "debilidades": ["electrico", "planta"], "megaevolucion": True, "gigamax": True},
+    {"nombre": "Pikachu", "numero": 25, "tipos": ["electrico"], "debilidades": ["tierra"], "megaevolucion": False, "gigamax": True},
+    {"nombre": "Raichu", "numero": 26, "tipos": ["electrico"], "debilidades": ["tierra"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Jolteon", "numero": 135, "tipos": ["electrico"], "debilidades": ["tierra"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Gengar", "numero": 94, "tipos": ["fantasma", "veneno"], "debilidades": ["psiquico", "fantasma", "siniestro", "tierra"], "megaevolucion": True, "gigamax": True},
+    {"nombre": "Haunter", "numero": 93, "tipos": ["fantasma", "veneno"], "debilidades": ["psiquico", "fantasma", "siniestro", "tierra"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Gastly", "numero": 92, "tipos": ["fantasma", "veneno"], "debilidades": ["psiquico", "fantasma", "siniestro", "tierra"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Chandelure", "numero": 609, "tipos": ["fantasma", "fuego"], "debilidades": ["agua", "tierra", "roca", "fantasma", "siniestro"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Onix", "numero": 95, "tipos": ["roca", "tierra"], "debilidades": ["agua", "planta", "hielo", "lucha", "tierra", "acero"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Steelix", "numero": 208, "tipos": ["acero", "tierra"], "debilidades": ["fuego", "agua", "lucha", "tierra"], "megaevolucion": True, "gigamax": False},
+    {"nombre": "Lucario", "numero": 448, "tipos": ["lucha", "acero"], "debilidades": ["fuego", "lucha", "tierra"], "megaevolucion": True, "gigamax": False},
+    {"nombre": "Metagross", "numero": 376, "tipos": ["acero", "psiquico"], "debilidades": ["fuego", "tierra", "fantasma", "siniestro"], "megaevolucion": True, "gigamax": False},
+    {"nombre": "Scizor", "numero": 212, "tipos": ["bicho", "acero"], "debilidades": ["fuego"], "megaevolucion": True, "gigamax": False},
+    {"nombre": "Garchomp", "numero": 445, "tipos": ["dragon", "tierra"], "debilidades": ["hielo", "dragon", "hada"], "megaevolucion": True, "gigamax": False},
+    {"nombre": "Blaziken", "numero": 257, "tipos": ["fuego", "lucha"], "debilidades": ["agua", "tierra", "volador", "psiquico"], "megaevolucion": True, "gigamax": False},
+    {"nombre": "Infernape", "numero": 392, "tipos": ["fuego", "lucha"], "debilidades": ["agua", "tierra", "volador", "psiquico"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Typhlosion", "numero": 157, "tipos": ["fuego"], "debilidades": ["agua", "tierra", "roca"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Lycanroc", "numero": 745, "tipos": ["roca"], "debilidades": ["agua", "planta", "lucha", "tierra", "acero"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Tyrantrum", "numero": 697, "tipos": ["roca", "dragon"], "debilidades": ["lucha", "tierra", "acero", "hielo", "dragon", "hada"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Alakazam", "numero": 65, "tipos": ["psiquico"], "debilidades": ["bicho", "fantasma", "siniestro"], "megaevolucion": True, "gigamax": False},
+    {"nombre": "Machamp", "numero": 68, "tipos": ["lucha"], "debilidades": ["psiquico", "volador", "hada"], "megaevolucion": False, "gigamax": True},
+    {"nombre": "Dragonite", "numero": 149, "tipos": ["dragon", "volador"], "debilidades": ["hielo", "dragon", "hada", "roca"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Mewtwo", "numero": 150, "tipos": ["psiquico"], "debilidades": ["bicho", "fantasma", "siniestro"], "megaevolucion": True, "gigamax": False},
+    {"nombre": "Articuno", "numero": 144, "tipos": ["hielo", "volador"], "debilidades": ["fuego", "electrico", "roca", "acero"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Zapdos", "numero": 145, "tipos": ["electrico", "volador"], "debilidades": ["hielo", "roca"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Moltres", "numero": 146, "tipos": ["fuego", "volador"], "debilidades": ["agua", "electrico", "roca"], "megaevolucion": False, "gigamax": False},
+    {"nombre": "Gyarados", "numero": 130, "tipos": ["agua", "volador"], "debilidades": ["electrico", "roca"], "megaevolucion": True, "gigamax": True},
+    {"nombre": "Lapras", "numero": 131, "tipos": ["agua", "hielo"], "debilidades": ["electrico", "planta", "lucha", "roca"], "megaevolucion": False, "gigamax": True},
+]
+
+# Debilidades de los Pokémons específicos (para el ejercicio)
+JOLTEON_TYPE = ["electrico"]
+LYCANROC_TYPE = ["roca"]
+TYRANTRUM_TYPE = ["roca", "dragon"]
